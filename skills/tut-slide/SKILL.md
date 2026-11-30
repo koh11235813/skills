@@ -119,3 +119,5 @@ Marp でこれらを使いたい場合は、LaTeX で単体 PDF/PNG を出力し
 - **ロゴのライセンス**: 上記のとおりロゴ画像は同梱していない。著作権は豊橋技術科学大学に帰属する（[サイトポリシー](https://www.tut.ac.jp/site-policy.html)）ため、各自で入手し、学内利用の範囲で使うこと。ロゴを含んだ成果物を再配布する場合は大学の規程を確認する。
 - **minted 使用時**: Python の Pygments と `-shell-escape` オプションが必要。`latexmk -lualatex -shell-escape template.tex` のように叩く。回避したい場合はテンプレのデフォルトである `listings` を使う。
 - **Marp の tikz/algorithm**: Marp は KaTeX 数式まで native サポート。tikz や algorithm を使いたい場合は素直に LaTeX Beamer 版を選ぶこと。
+| 11 | 最終スライド（まとめ） | `frame` + `itemize` + `tuthighlight` | 箇条書き + `<div class="highlight-box">` |
+| 12 | 質疑用の補助スライド | 最終スライドの後ろに `\appendix` + `frame` | 最終スライドの後ろに続けて置き、タイトルを「補足：」で始める |
