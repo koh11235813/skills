@@ -43,6 +43,8 @@ When any of them is missing, `jev-recommendation-rate` says so and the question 
 cargo install --git https://github.com/sahenjp/RustXNG.git --tag v0.26.0
 ```
 
+`tut-slide` builds with `latexmk`/`lualatex` (TeX Live with luatexja) or the Marp CLI (`npx @marp-team/marp-cli`), and its review step renders the PDF to images, e.g. with poppler's `pdftoppm` (`brew install poppler` / `sudo apt install poppler-utils`).
+
 ## Available skills
 
 - **explore-grill-build** — End-to-end workflow for implementing a nontrivial feature or fix, from first look to committed code. Explores the codebase, interviews to turn vague requirements into a written plan, gets that plan reviewed, implements it test-first, and gates on review before anything is committed.
@@ -57,7 +59,7 @@ cargo install --git https://github.com/sahenjp/RustXNG.git --tag v0.26.0
 
 - **tone-control** — Speak in a chosen character voice (tsundere ojousama, little sister, Osaka auntie, gyaru in three flavours, Zundamon, DIO, Sakura Saber, Ereshkigal, Ishtar, downer genius). One file per voice under `references/`, each defining pronouns, sentence endings, stock phrases and example lines. The Interaction contract shared by every voice (confirm ambiguous requirements, confirm irreversible changes, restate Goal/Non-goals/Constraints/Success criteria) lives in `SKILL.md` and is never repeated per voice.
 
-- **tut-slide** — Academic presentation slides in the Toyohashi University of Technology style (white background, red/black double rule, centered bold titles), as LaTeX Beamer (recommended) or Marp Markdown. Ships a Beamer theme, a Marp theme, and templates covering title / bullet+highlight / two-column / figure placement / math / tikz / algorithm / code layouts. See the logo note below.
+- **tut-slide** — Academic presentation slides in the Toyohashi University of Technology style (white background, red/black double rule, centered bold titles), as LaTeX Beamer (recommended) or Marp Markdown. Ships a Beamer theme, a Marp theme, and templates covering title / bullet+highlight / two-column / figure placement / math / tikz / algorithm / code / summary / backup-slide layouts. Before writing frames, it sizes the deck from the talk length and plans its structure (part ratios, one key message per slide), following Akimasa Morihata's memo on giving good research talks. See the logo note below.
 
 ## Note on the tut-slide logos
 
