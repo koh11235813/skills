@@ -43,6 +43,8 @@ export TYPESAFE_API_KEY=... # キーは https://typesafe.ai で取得
 cargo install --git https://github.com/sahenjp/RustXNG.git --tag v0.26.0
 ```
 
+`tut-slide` のビルドには、`latexmk`/`lualatex`（luatexja を含む TeX Live）か Marp CLI（`npx @marp-team/marp-cli`）が要る。点検の手順では PDF を画像にするので、poppler の `pdftoppm` などが要る（`brew install poppler` / `sudo apt install poppler-utils`）。
+
 ## 収録されているスキル
 
 - **explore-grill-build**: 些細ではない機能追加・修正を、最初の調査からコミットまで一気通貫でやり切るワークフロー。コードベースを探索し、曖昧な要件をインタビュー形式で具体的なプランに落とし込み、そのプランをレビューし、テストファーストで実装し、コミット前に必ずレビューゲートを通す。
@@ -57,7 +59,7 @@ cargo install --git https://github.com/sahenjp/RustXNG.git --tag v0.26.0
 
 - **tone-control**: 会話・応答の口調を、指定したキャラクターに切り替える。ツンデレお嬢様・妹キャラ・関西のおばちゃん・ギャル3種・ずんだもん・DIO・桜セイバー・エレシュキガル・イシュタル・ダウナー系天才少女を収録。1口調1ファイルで `references/` 配下に置き、一人称・語尾・頻出フレーズ・例文を定義する。全口調共通の Interaction contract（曖昧な要件の確認、不可逆な操作の確認、Goal/Non-goals/Constraints/Success criteria の冒頭再掲）は `SKILL.md` に集約し、口調ファイル側では繰り返さない。
 
-- **tut-slide**: 豊橋技術科学大学スタイル（白背景・赤/黒二重線・中央寄せ太字タイトル）の学術発表スライドを、LaTeX Beamer（推奨）または Marp Markdown で作る。Beamer テーマ、Marp テーマ、そしてタイトル / 篇首+bullet+ハイライト / 2カラム比較 / 図配置 / 数式 / tikz / algorithm / code を網羅したテンプレを同梱。ロゴについては下記の注意を参照。
+- **tut-slide**: 豊橋技術科学大学スタイル（白背景・赤/黒二重線・中央寄せ太字タイトル）の学術発表スライドを、LaTeX Beamer（推奨）または Marp Markdown で作る。Beamer テーマ、Marp テーマ、そしてタイトル / 篇首+bullet+ハイライト / 2カラム比較 / 図配置 / 数式 / tikz / algorithm / code / まとめ / 質疑用補助を網羅したテンプレを同梱。フレームを書く前に、発表時間から枚数を見積もり、構成（パート配分と各スライドのキーメッセージ）を設計する（森畑明昌「良い発表をするために」に基づく）。ロゴについては下記の注意を参照。
 
 ## tut-slide のロゴについて
 

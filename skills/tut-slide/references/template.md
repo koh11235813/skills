@@ -14,11 +14,11 @@ Build:
 Notes:
 - Requires theme.css in the same directory (or pass --theme-set path).
 - ./images/tut-logo.png and ./images/tut-logo2.png are optional (unbranded without them).
-- Marp CLI strips inline `style` attributes — only `class` survives. Size
+- Marp CLI strips inline `style` attributes: only `class` survives. Size
   figures with the theme's modifier classes: .figbox / .figbox.tall /
   .figbox.short (short = wide-and-low, pushed to the bottom of the slide).
 - For high-end LaTeX content (tikz / algorithm / advanced math), prefer the
-  LaTeX Beamer template — render such content to PNG and embed here.
+  LaTeX Beamer template, or render such content to PNG and embed here.
 -->
 
 
@@ -133,3 +133,22 @@ int main(void) {
 tikz / algorithm を使いたい場合は素直に LaTeX Beamer テンプレを使うか、
 LaTeX で単体 PDF/PNG を出してから ![](image.png) で埋め込む。
 -->
+
+---
+
+## まとめ
+
+- 取り組んだ問題を一文で
+- 提案したことを一文で
+- 分かったこと・今後の課題を一文で
+
+<div class="highlight-box">
+聴衆に持ち帰ってほしい一文
+</div>
+
+---
+
+## 補足：本編で省いた実験の詳細
+
+- 質問を受けたときだけ開く
+- 練習で削ったスライドや、以前のミーティング資料の流用先にする
